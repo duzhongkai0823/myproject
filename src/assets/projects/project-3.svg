@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#fef3c7"/>
+  <rect x="48" y="44" width="704" height="412" rx="18" fill="#ffffff" stroke="#fde68a" stroke-width="2"/>
+  <path d="M48 62a18 18 0 0 1 18-18h668a18 18 0 0 1 18 18v30H48z" fill="#f1f5f9"/>
+  <circle cx="80" cy="68" r="7" fill="#f87171"/>
+  <circle cx="104" cy="68" r="7" fill="#fbbf24"/>
+  <circle cx="128" cy="68" r="7" fill="#34d399"/>
+  <text x="100" y="150" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="36" font-weight="700" fill="#92400e">任务管理应用</text>
+  <rect x="100" y="190" width="600" height="56" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+  <rect x="116" y="206" width="24" height="24" rx="6" fill="#f59e0b"/>
+  <rect x="160" y="210" width="300" height="16" rx="8" fill="#78716c"/>
+  <rect x="100" y="262" width="600" height="56" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+  <rect x="116" y="278" width="24" height="24" rx="6" fill="#f59e0b"/>
+  <rect x="160" y="282" width="240" height="16" rx="8" fill="#78716c"/>
+  <rect x="100" y="334" width="600" height="56" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+  <rect x="116" y="350" width="24" height="24" rx="6" fill="#fbbf24"/>
+  <rect x="160" y="354" width="360" height="16" rx="8" fill="#78716c"/>
+</svg>

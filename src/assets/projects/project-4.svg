@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#e0e7ff"/>
+  <rect x="48" y="44" width="704" height="412" rx="18" fill="#0f172a" stroke="#c7d2fe" stroke-width="2"/>
+  <path d="M48 62a18 18 0 0 1 18-18h668a18 18 0 0 1 18 18v30H48z" fill="#1e293b"/>
+  <circle cx="80" cy="68" r="7" fill="#f87171"/>
+  <circle cx="104" cy="68" r="7" fill="#fbbf24"/>
+  <circle cx="128" cy="68" r="7" fill="#34d399"/>
+  <text x="100" y="160" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="36" font-weight="700" fill="#e0e7ff">开源工具库</text>
+  <rect x="100" y="200" width="180" height="14" rx="7" fill="#a5b4fc"/>
+  <rect x="130" y="232" width="300" height="14" rx="7" fill="#818cf8"/>
+  <rect x="130" y="264" width="240" height="14" rx="7" fill="#6366f1"/>
+  <rect x="130" y="296" width="340" height="14" rx="7" fill="#818cf8"/>
+  <rect x="100" y="328" width="140" height="14" rx="7" fill="#a5b4fc"/>
+  <rect x="100" y="360" width="220" height="14" rx="7" fill="#6366f1"/>
+</svg>
